@@ -1,0 +1,95 @@
+{
+  "scope": {
+    "job": "sample",
+    "event": 4,
+    "start": 21,
+    "end": 26
+  },
+  "hypotheses": [
+    "late",
+    "fetch",
+    "compute"
+  ],
+  "tools": [
+    {
+      "id": "wait",
+      "source": "communication",
+      "checks": [
+        "late"
+      ],
+      "after": [],
+      "version": "1",
+      "skill": "timeline",
+      "cost": 1
+    },
+    {
+      "id": "timing",
+      "source": "stage",
+      "checks": [
+        "fetch",
+        "compute"
+      ],
+      "after": [
+        "wait"
+      ],
+      "version": "1",
+      "skill": "timeline",
+      "cost": 1
+    },
+    {
+      "id": "retry",
+      "source": "backup",
+      "checks": [
+        "fetch",
+        "compute"
+      ],
+      "after": [
+        "timing"
+      ],
+      "version": "1",
+      "skill": "timeline",
+      "cost": 1
+    }
+  ],
+  "budget": 3,
+  "replies": {
+    "wait": {
+      "scope": {
+        "job": "sample",
+        "event": 4,
+        "start": 21,
+        "end": 26
+      },
+      "source": "communication",
+      "status": "data",
+      "values": {
+        "late": true
+      }
+    },
+    "timing": {
+      "scope": {
+        "job": "sample",
+        "event": 4,
+        "start": 21,
+        "end": 26
+      },
+      "source": "stage",
+      "status": "failed",
+      "values": {}
+    },
+    "retry": {
+      "scope": {
+        "job": "sample",
+        "event": 4,
+        "start": 21,
+        "end": 26
+      },
+      "source": "backup",
+      "status": "data",
+      "values": {
+        "fetch": true,
+        "compute": false
+      }
+    }
+  }
+}

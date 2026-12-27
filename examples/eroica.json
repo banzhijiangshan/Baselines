@@ -1,0 +1,77 @@
+{
+  "members": [
+    "r0",
+    "r1"
+  ],
+  "detector": {
+    "history": 4
+  },
+  "lead": 2,
+  "duration": 2,
+  "budget": 2,
+  "steps": [
+    {
+      "step": 0,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 1,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 2,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 3,
+      "durations": {
+        "r0": 100,
+        "r1": 150
+      }
+    },
+    {
+      "step": 4,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 5,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 6,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 7,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    },
+    {
+      "step": 8,
+      "durations": {
+        "r0": 100,
+        "r1": 100
+      }
+    }
+  ]
+}

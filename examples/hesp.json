@@ -1,0 +1,36 @@
+{
+  "prior": {
+    "fetch": 1,
+    "compute": 1
+  },
+  "probes": [
+    {
+      "id": "local",
+      "cost": 1,
+      "likelihoods": {
+        "fetch": {
+          "a": 1,
+          "b": 0
+        },
+        "compute": {
+          "a": 0,
+          "b": 1
+        }
+      }
+    },
+    {
+      "id": "expensive",
+      "cost": 2,
+      "likelihoods": {
+        "fetch": {
+          "a": 1,
+          "b": 0
+        },
+        "compute": {
+          "a": 0,
+          "b": 1
+        }
+      }
+    }
+  ]
+}
